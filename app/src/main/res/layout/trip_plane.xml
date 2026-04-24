@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Plan Your Trip"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#222"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Destination -->
+        <TextView
+            android:id="@+id/planDestination"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Destination"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#444"
+            android:padding="12dp"
+            android:background="@android:color/white"
+            android:elevation="2dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Start Date -->
+        <EditText
+            android:id="@+id/startDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Start Date"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- End Date -->
+        <EditText
+            android:id="@+id/endDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="End Date"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Persons -->
+        <EditText
+            android:id="@+id/personCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Number of Persons"
+            android:inputType="number"
+            android:padding="14dp"
+            android:background="@android:color/white"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Button -->
+        <Button
+            android:id="@+id/confirmTrip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirm Trip"
+            android:textAllCaps="false"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            android:backgroundTint="#4CAF50"
+            android:elevation="4dp"
+            android:padding="14dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Summary CARD -->
+        <LinearLayout
+            android:id="@+id/finalSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:padding="18dp"
+            android:background="@drawable/bg_summary_card"
+            android:elevation="6dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/summaryTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trip Summary"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#111"
+                android:paddingBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/summaryDestination"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:paddingBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/summaryDays"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:paddingBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/summaryPersons"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:paddingBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/summaryCost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#4CAF50"
+                android:paddingTop="8dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

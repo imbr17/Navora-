@@ -1,0 +1,26 @@
+<resources>
+
+    <string name="app_name">Navora</string>
+
+    <!-- Basic -->
+    <string name="hello_world">Hello World</string>
+    <string name="click_me">Click me</string>
+
+    <!-- Home Screen -->
+    <string name="let_s_travel">LET\'S TRAVEL</string>
+    <string name="just_right_now">JUST RIGHT NOW</string>
+    <string name="explore_now">EXPLORE NOW</string>
+
+    <!-- Details -->
+    <string name="beautiful_place_description_here">
+        Beautiful place description here
+    </string>
+
+    <string name="rating_format">⭐ %1$s</string>
+    <string name="price_format">$ %1$s / person</string>
+
+    <string name="book_now">Book Now</string>
+    <string name="_500_person">$ 500 / person</string>
+    <string name="_4_5">rating\n</string>
+
+</resources>

@@ -1,0 +1,88 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# =========================
+# Android Studio / IntelliJ
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+**/build/
+local.properties
+
+# Gradle wrapper (keep these files)
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# =========================
+# Android
+# =========================
+*.apk
+*.aar
+*.ap_
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# =========================
+# Keystore files (VERY IMPORTANT)
+# =========================
+*.jks
+*.keystore
+
+# =========================
+# Log files
+# =========================
+*.log
+logcat.txt
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Navigation / Build cache
+# =========================
+.navigation/
+*.hprof
+
+# =========================
+# Firebase / Google services (optional secret files)
+# =========================
+google-services.json
+
+# =========================
+# Kotlin / Java
+# =========================
+*.class
+*.dex
+*.jar
+
+# =========================
+# Local env
+# =========================
+.env
