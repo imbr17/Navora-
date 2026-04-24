@@ -146,9 +146,9 @@ class TripPlanActivity : AppCompatActivity() {
                 "👥 Persons: $persons"
 
             findViewById<TextView>(R.id.summaryCost).text =
-                "💰 Total: ${currencySymbol}${total.toInt()} ($currencyName)\n" +
-                        "🔥 Discount: ${currencySymbol}${discount.toInt()}\n" +
-                        "🧾 Tax: ${currencySymbol}${tax.toInt()}"
+                "💰 Total: ${currencySymbol} ${total.toInt()} ($currencyName)\n" +
+                        "🔥 Discount: ${currencySymbol} ${discount.toInt()}\n" +
+                        "🧾 Tax: ${currencySymbol} ${tax.toInt()}"
 
             // 📜 AUTO SCROLL
             scrollView.post {
