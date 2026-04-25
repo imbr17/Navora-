@@ -5,7 +5,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- BACKGROUND -->
     <ImageView
         android:id="@+id/bg"
         android:layout_width="0dp"
@@ -19,7 +18,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    <!-- DARK OVERLAY -->
     <View
         android:layout_width="0dp"
         android:layout_height="0dp"
@@ -29,7 +27,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    <!-- GUIDELINE -->
     <androidx.constraintlayout.widget.Guideline
         android:id="@+id/topGuide"
         android:orientation="horizontal"
@@ -37,7 +34,6 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
 
-    <!-- TITLE -->
     <TextView
         android:id="@+id/t1"
         android:layout_width="wrap_content"
@@ -50,7 +46,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    <!-- SUBTITLE -->
     <TextView
         android:id="@+id/t2"
         android:layout_width="wrap_content"
@@ -63,7 +58,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
-    <!-- BUTTON -->
     <Button
         android:id="@+id/btn"
         android:layout_width="wrap_content"

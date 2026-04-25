@@ -34,7 +34,6 @@ class MyAdapter(
 
         holder.title.text = item.title
 
-        // ✅ show first image in list
         holder.image.setImageResource(item.images[0])
 
         holder.button.setOnClickListener {

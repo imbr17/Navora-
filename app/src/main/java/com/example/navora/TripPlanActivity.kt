@@ -100,7 +100,6 @@ class TripPlanActivity : AppCompatActivity() {
                 return false
             }
 
-            // 💰 COUNTRY BASED PRICING + CURRENCY
             val (pricePerPerson, currencyName, currencySymbol) = when (destination.text.toString()) {
 
                 "Bangladesh" -> Triple(3000, "BDT", "৳")
@@ -114,7 +113,6 @@ class TripPlanActivity : AppCompatActivity() {
 
             val baseCost = days * persons * pricePerPerson
 
-            // 🎁 DISCOUNT
             val discountRate = when {
                 days >= 10 -> 0.20
                 days >= 5 -> 0.10
@@ -123,17 +121,14 @@ class TripPlanActivity : AppCompatActivity() {
 
             val discount = baseCost * discountRate
 
-// cap discount properly (not after using it weirdly)
             val cappedDiscount = minOf(discount, 200.0)
 
             val afterDiscount = baseCost - cappedDiscount
 
-// 🧾 TAX (apply on final payable amount, not discount)
             val tax = afterDiscount * 0.08
 
             val total = afterDiscount + tax
 
-            // 📦 SHOW UI
             finalSummary.visibility = View.VISIBLE
 
             findViewById<TextView>(R.id.summaryDestination).text =
@@ -150,7 +145,6 @@ class TripPlanActivity : AppCompatActivity() {
                         "🔥 Discount: ${currencySymbol} ${discount.toInt()}\n" +
                         "🧾 Tax: ${currencySymbol} ${tax.toInt()}"
 
-            // 📜 AUTO SCROLL
             scrollView.post {
                 scrollView.smoothScrollTo(0, finalSummary.bottom)
             }

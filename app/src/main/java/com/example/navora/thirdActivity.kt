@@ -33,10 +33,8 @@ class ThirdActivity : AppCompatActivity() {
             return
         }
 
-        // 🔥 DEBUG (IMPORTANT)
         android.util.Log.d("DEBUG", "Images size = ${data.images.size}")
 
-        // 🔥 VIEWPAGER FIX
         imageSlider.apply {
             adapter = ImageSliderAdapter(data.images)
             clipToPadding = false

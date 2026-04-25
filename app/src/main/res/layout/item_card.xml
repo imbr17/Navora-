@@ -8,12 +8,10 @@
     app:cardCornerRadius="16dp"
     app:cardElevation="6dp">
 
-    <!-- STACK LAYOUT -->
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
-        <!-- FULL IMAGE -->
         <ImageView
             android:id="@+id/image"
             android:layout_width="match_parent"
@@ -22,13 +20,11 @@
             android:src="@android:drawable/ic_menu_gallery"
             tools:ignore="ContentDescription" />
 
-        <!-- DARK OVERLAY FOR TEXT VISIBILITY -->
         <View
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:background="#40000000" />
 
-        <!-- TEXT + BUTTON ON IMAGE -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -36,7 +32,6 @@
             android:padding="16dp"
             android:gravity="bottom">
 
-            <!-- TITLE -->
             <TextView
                 android:id="@+id/title"
                 android:layout_width="wrap_content"
@@ -48,7 +43,6 @@
                 android:layout_marginBottom="10dp"
                 tools:ignore="HardcodedText" />
 
-            <!-- BUTTON -->
             <Button
                 android:id="@+id/button"
                 android:layout_width="wrap_content"

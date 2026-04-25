@@ -3,13 +3,11 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- 🖼️ IMAGE SLIDER (FULL BACKGROUND) -->
     <androidx.viewpager2.widget.ViewPager2
         android:id="@+id/detailImage"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
 
-    <!-- 🌫️ DARK OVERLAY (SAFE, NO TOUCH BLOCK) -->
     <View
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -17,7 +15,7 @@
         android:clickable="false"
         android:focusable="false" />
 
-    <!-- 📄 TOP CONTENT (TITLE + RATING + DESC) -->
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -52,7 +50,7 @@
             android:paddingTop="8dp"/>
     </LinearLayout>
 
-    <!-- 💰 PRICE + BOOK BUTTON (BOTTOM FIXED) -->
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="90dp"

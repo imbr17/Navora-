@@ -19,7 +19,6 @@ class SecondActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        // ✅ FIX STATUS BAR / UI LAYOUT ISSUE
         WindowCompat.setDecorFitsSystemWindows(window, true)
         supportActionBar?.hide()
         setContentView(R.layout.activity_second)
@@ -29,7 +28,6 @@ class SecondActivity : AppCompatActivity() {
 
         viewModel = ViewModelProvider(this)[PlaceViewModel::class.java]
 
-        // ✅ INIT ADAPTER ONCE
         adapter = MyAdapter(emptyList()) { item ->
             val intent = Intent(this, ThirdActivity::class.java)
             intent.putExtra("data", item)
@@ -38,7 +36,6 @@ class SecondActivity : AppCompatActivity() {
 
         recyclerView.adapter = adapter
 
-        // ✅ UPDATE ONLY DATA (not adapter)
         viewModel.places.observe(this) { list ->
             adapter.updateList(list)
         }
